@@ -28,7 +28,7 @@ def chat(query: Query):
     user_msg = query.message
 
     response = client.chat.completions.create(
-        model="llama3-70b",
+        model="llama-3.3-70b-versatile",
         messages=[
             {"role": "system", "content": "You are a friendly chatbot that greets users politely."},
             {"role": "user", "content": user_msg}
